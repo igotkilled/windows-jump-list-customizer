@@ -6,6 +6,19 @@ Windows 11 limits taskbar right-click Jump Lists to a small number of recent ite
 
 ---
 
+## 📸 Screenshots
+
+| Dark Mode — OS-Wide & Per-App Controls | Light Mode — Windows 11 Fluent UI |
+| :---: | :---: |
+| ![Dark Mode — OS-Wide & Per-App Controls](docs/screenshots/main-dark-v1.0.png) | ![Light Mode — Windows 11 Fluent UI](docs/screenshots/main-light-v1.0.png) |
+
+<p align="center">
+  <strong>Per-User Windows Installer Wizard (No Admin Required)</strong><br><br>
+  <img src="docs/screenshots/installer-v1.0.png" alt="Windows Installer Wizard" width="480" />
+</p>
+
+---
+
 ## Features
 
 - **OS-Wide Jump List Limit** — Raise the global Windows 11 ceiling (5 to 60 items) and toggle OS-wide recent item tracking (`JumpListItems_Maximum`, `Start_JumpListItems`, `Start_TrackDocs`).
