@@ -1,0 +1,20 @@
+# Build outputs & release binaries (upload release/* to GitHub Releases instead of committing)
+release/
+*.exe
+*.pdb
+*.dll
+
+# Local runtime & temporary files
+cache/
+jump-list-config.json
+*.prev.exe
+*.old.exe
+*.log
+
+# IDE / OS artifacts
+.vs/
+.vscode/
+bin/
+obj/
+Thumbs.db
+Desktop.ini
